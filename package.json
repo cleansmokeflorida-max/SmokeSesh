@@ -1,0 +1,12 @@
+{
+  "name": "smokesesh-memberships",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "SmokeSesh weekly/monthly membership prototype and customer acquisition + revenue engine (no real charges).",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": { "node": ">=20" }
+}
