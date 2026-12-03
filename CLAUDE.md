@@ -55,4 +55,5 @@ Return a concise evidence report with repo URL, commit SHA, preview URL, tests, 
 - Never connect to the CLEAN SOCIAL Supabase project or any SoCleanSocial credential. `npm test` includes a secret/cross-project scan.
 - Payments: test mode only (`TestModeBilling`, `live:false`). No real charges until the owner approves this brand's own Stripe/Shopify account.
 - Run `npm test` before every commit; paste the summary into `TEST_RESULTS.md`. Update `BACKLOG.md` and BLACKWELL-HQ `ASSIGNMENTS.md` after each unit of work.
-- Do not push while the GitHub repo is public (see docs/INVENTORY.md §4).
+- Repository visibility: the owner approved public repositories on 2026-12-03 ("Keep them public it's fine"). This overrides the brief's "use private repositories" line for this repo. Because the repo is public, never commit secrets, customer data or unredacted recovered credentials; `test/security.test.js` enforces this.
+- Browser check: `NODE_PATH=$(npm root -g) node scripts/browser-check.mjs` (Playwright; writes docs/screenshots/).

@@ -1,12 +1,15 @@
 {
-  "name": "smokesesh-memberships",
-  "version": "0.1.0",
+  "name": "smokesesh",
+  "version": "0.2.0",
   "private": true,
   "type": "module",
-  "description": "SmokeSesh weekly/monthly membership prototype and customer acquisition + revenue engine (no real charges).",
+  "description": "SmokeSesh community rooms, creator memberships and Creator launch kit — isolated preview (test-mode billing, no live charges).",
   "scripts": {
     "start": "node src/server.js",
-    "test": "node --test test/*.test.js"
+    "test": "node --test test/*.test.js",
+    "check:browser": "node scripts/browser-check.mjs"
   },
-  "engines": { "node": ">=20" }
+  "engines": {
+    "node": ">=20"
+  }
 }

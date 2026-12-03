@@ -45,7 +45,11 @@ The header and hero logos are embedded WebP data URIs, and there is an SVG flame
    - Archived files are left untouched.
 6. **Reserved profiles** (C Nasty "The Founding Father", LV.DON, BUDDAH) are previews with no verified identity. The new build keeps claim-by-review, with no automatic grants.
 
-## 4. Repository visibility (blocker found 2026-12-03)
-GitHub reports `cleansmokeflorida-max/SmokeSesh`, `Blackwell-HQ`, `MeGoShowDj` and `SoCleanSocial` as **public**, but the owner requires private repositories.
-The session proxy refuses repository-settings writes, so the owner must switch each repo to private (Settings → General → Danger Zone → Change visibility).
-New work stays local until then.
+## 4. Repository visibility (resolved 2026-12-03)
+GitHub reports `cleansmokeflorida-max/SmokeSesh`, `Blackwell-HQ`, `MeGoShowDj` and `SoCleanSocial` as **public**. The owner's brief asked for private repositories, and the session proxy refuses repository-settings writes. The owner then decided: **"Keep them public it's fine."**
+
+Consequences:
+- Pushing is allowed.
+- Secrets, customer data and unredacted recovered credentials must never be committed.
+- Recovered Framer files keep CLEAN SOCIAL values redacted; the byte-exact originals stay in Framer.
+- `test/security.test.js` scans every commit candidate.

@@ -1,0 +1,5 @@
+week,day,date,start_time,end_time,time_zone,session_title,host,backup_host,room_or_link,age_minimum,safety_contact,notes
+1,Friday,YYYY-MM-DD,20:00,21:00,America/New_York,Opening night: meet the room,Host name,Backup name,Room name or link,13,Moderator name,Pin welcome + rules
+2,Friday,YYYY-MM-DD,20:00,21:00,America/New_York,Weekly anchor session,Host name,Backup name,Room name or link,13,Moderator name,
+3,Friday,YYYY-MM-DD,20:00,21:00,America/New_York,Community pick night,Host name,Backup name,Room name or link,13,Moderator name,Vote on theme in week 2
+4,Friday,YYYY-MM-DD,20:00,21:00,America/New_York,Month-one wrap and Q&A,Host name,Backup name,Room name or link,13,Moderator name,Ask for feedback

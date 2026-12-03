@@ -1,9 +1,13 @@
-# SmokeSesh Roadmap
-| Phase | Goal | Status |
+# SmokeSesh roadmap
+
+| Phase | Scope | Status |
 |---|---|---|
-| 0 | Membership + acquisition prototype (this repo) | tested |
-| 1 | Merge into the real SmokeSesh app once its source is supplied | blocked |
-| 2 | Database persistence (e.g. Supabase free tier) | pending |
-| 3 | Stripe Billing (test mode → live after approval) | pending |
-| 4 | Ticket-checkout membership upsell + early-access drops live | pending |
-| 5 | Growth: referral leaderboard page, win-back emails, UTM dashboards | pending |
+| Day 0 | Recover the Framer source (credentials redacted), import owner package v1, audit | completed (7ddcf4b) |
+| Days 1–2 | First paid pilot: the Creator launch kit deliverable, landing and offer pages, transparent offer, test plan | completed and tested (this branch) |
+| Days 3–4 | Brand-scoped test-mode billing, entitlements, security checks, RLS migration, two-device chat | completed and tested (this branch) |
+| Days 5–7 | Organic pilot drafts (2 posts, ad script, co-hosted event, 5 prospect routes) | drafts done; **blocked on approval** to publish or contact |
+| Next | Dedicated Supabase project and data migration out of CLEAN SOCIAL; real Stripe test keys; preview hosting | blocked (approvals #1–#3, #6) |
+| Later | Room Template Marketplace; sponsored nights; done-for-you launch service | pending |
+| Deferred | WebRTC/SFU, TURN, ingest (LiveKit or Mux) | deferred until the cost cap is approved and 2+ Creator Studio subscribers exist |
+
+Timing is a plan, not a promise.
