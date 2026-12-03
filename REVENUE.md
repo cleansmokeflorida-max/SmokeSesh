@@ -1,4 +1,4 @@
-# SmokeSesh Growth Playbook
+# SmokeSesh Revenue Strategy (growth playbook)
 
 ## Revenue levers (in priority order)
 1. **Monthly-first pricing page.** Monthly is shown as "BEST VALUE" with the dollar savings, which anchors buyers toward the higher-LTV plan.
